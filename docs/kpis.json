@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-25T22:48:51.658Z",
-  "gerado_em_label": "25/11/2026, 19:48",
+  "gerado_em": "2026-11-27T20:23:03.604Z",
+  "gerado_em_label": "27/11/2026, 17:23",
   "periodo": {
     "ano": 2026,
     "mes": 11
@@ -10,10 +10,15 @@
     "finance": {
       "receita_total": 40350,
       "despesas_gerais": 27162.19,
-      "despesas_veiculos": 4227.27,
-      "investimento_total": 1230,
-      "lucro_liquido": 8960.54,
+      "despesas_veiculos": 5427.2699999999995,
+      "investimento_total": 2680,
+      "lucro_liquido": 7760.540000000002,
       "despesas_por_veiculo": [
+        {
+          "vehicle_id": 11,
+          "total": 1200,
+          "classificacao": "Despesa"
+        },
         {
           "vehicle_id": 24,
           "total": 700,
@@ -40,6 +45,11 @@
           "classificacao": "Despesa"
         },
         {
+          "vehicle_id": 34,
+          "total": 1450,
+          "classificacao": "Investimento"
+        },
+        {
           "vehicle_id": 36,
           "total": 883,
           "classificacao": "Despesa"
@@ -47,6 +57,10 @@
       ],
       "multas_por_veiculo": [],
       "manutencoes_por_veiculo": [
+        {
+          "vehicle_id": 11,
+          "total": 1200
+        },
         {
           "vehicle_id": 24,
           "total": 700
@@ -66,6 +80,10 @@
         {
           "vehicle_id": 32,
           "total": 252.4
+        },
+        {
+          "vehicle_id": 34,
+          "total": 1450
         },
         {
           "vehicle_id": 36,
@@ -237,10 +255,10 @@
       ]
     },
     "accounting": {
-      "receita_total": 345719.65,
-      "despesa_total": 328796.38999999996,
-      "saldo": 16923.260000000068,
-      "lancamentos": 1077
+      "receita_total": 345869.65,
+      "despesa_total": 331446.38999999996,
+      "saldo": 14423.260000000068,
+      "lancamentos": 1079
     },
     "kpis": {
       "periodo": {
@@ -252,19 +270,19 @@
       "fase1": {
         "fluxo_caixa": {
           "proj_30d": {
-            "receita": 23017.42,
+            "receita": 18865.32,
             "despesa": 17963.58,
-            "saldo": 5053.8399999999965
+            "saldo": 901.739999999998
           },
           "proj_60d": {
-            "receita": 23017.42,
+            "receita": 18865.32,
             "despesa": 21115.230000000003,
-            "saldo": 1902.189999999995
+            "saldo": -2249.9100000000035
           },
           "proj_90d": {
-            "receita": 23017.42,
+            "receita": 18865.32,
             "despesa": 23916.880000000005,
-            "saldo": -899.4600000000064
+            "saldo": -5051.560000000005
           }
         },
         "roi_por_veiculo": [
@@ -278,17 +296,6 @@
             "investimento_total": 27850,
             "lucro_acumulado": 2568.14,
             "roi_pct": 9.22
-          },
-          {
-            "vehicle_id": 37,
-            "vehicle_name": "BYD DOLPHIN GS",
-            "plate": "UQZ0H38",
-            "valor_compra": 0,
-            "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 1200,
-            "investimento_total": 0,
-            "lucro_acumulado": 1200,
-            "roi_pct": 0
           },
           {
             "vehicle_id": 10,
@@ -465,11 +472,33 @@
             "investimento_total": 100000,
             "lucro_acumulado": -95350,
             "roi_pct": -95.35
+          },
+          {
+            "vehicle_id": 37,
+            "vehicle_name": "BYD DOLPHIN GS",
+            "plate": "UQZ0H38",
+            "valor_compra": 139990,
+            "total_despesas_acumuladas": 0,
+            "total_receita_acumulada": 1200,
+            "investimento_total": 139990,
+            "lucro_acumulado": -138790,
+            "roi_pct": -99.14
           }
         ]
       },
       "fase2": {
         "utilizacao_por_veiculo": [
+          {
+            "vehicle_id": 11,
+            "vehicle_name": "MOBI 24",
+            "plate": "SYI0A86",
+            "dias_alugados": 36,
+            "dias_no_mes": 30,
+            "taxa_utilizacao_pct": 120,
+            "daily_rate": 92.86,
+            "receita_realizada": 3342.96,
+            "receita_perdida_ociosidade": -557.16
+          },
           {
             "vehicle_id": 8,
             "vehicle_name": "PULSE 2024",
@@ -493,9 +522,9 @@
             "receita_perdida_ociosidade": -428.56
           },
           {
-            "vehicle_id": 23,
-            "vehicle_name": "VW POLO TRACK CINZA 24",
-            "plate": "SUD7A35",
+            "vehicle_id": 27,
+            "vehicle_name": "FIAT CRONOS DRIVE",
+            "plate": "SIT7E16",
             "dias_alugados": 34,
             "dias_no_mes": 30,
             "taxa_utilizacao_pct": 113.3,
@@ -504,9 +533,9 @@
             "receita_perdida_ociosidade": -400
           },
           {
-            "vehicle_id": 27,
-            "vehicle_name": "FIAT CRONOS DRIVE",
-            "plate": "SIT7E16",
+            "vehicle_id": 23,
+            "vehicle_name": "VW POLO TRACK CINZA 24",
+            "plate": "SUD7A35",
             "dias_alugados": 34,
             "dias_no_mes": 30,
             "taxa_utilizacao_pct": 113.3,
@@ -568,17 +597,6 @@
             "daily_rate": 100,
             "receita_realizada": 3200,
             "receita_perdida_ociosidade": -200
-          },
-          {
-            "vehicle_id": 11,
-            "vehicle_name": "MOBI 24",
-            "plate": "SYI0A86",
-            "dias_alugados": 31,
-            "dias_no_mes": 30,
-            "taxa_utilizacao_pct": 103.3,
-            "daily_rate": 92.86,
-            "receita_realizada": 2878.66,
-            "receita_perdida_ociosidade": -92.86
           },
           {
             "vehicle_id": 31,
@@ -679,6 +697,54 @@
             "receita_perdida_manutencao": 535.7
           },
           {
+            "vehicle_id": 11,
+            "vehicle_name": "MOBI 24",
+            "num_manutencoes": 1,
+            "media_dias_manutencao": 1,
+            "total_dias_parado": 1,
+            "receita_perdida_manutencao": 92.86
+          },
+          {
+            "vehicle_id": 23,
+            "vehicle_name": "VW POLO TRACK CINZA 24",
+            "num_manutencoes": 0,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
+            "vehicle_id": 24,
+            "vehicle_name": "HYUNDAI HB20 VISION",
+            "num_manutencoes": 1,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
+            "vehicle_id": 6,
+            "vehicle_name": "VOYAGE",
+            "num_manutencoes": 0,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
+            "vehicle_id": 8,
+            "vehicle_name": "PULSE 2024",
+            "num_manutencoes": 0,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
+            "vehicle_id": 10,
+            "vehicle_name": "PULSE 22",
+            "num_manutencoes": 0,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
             "vehicle_id": 27,
             "vehicle_name": "FIAT CRONOS DRIVE",
             "num_manutencoes": 1,
@@ -737,7 +803,7 @@
           {
             "vehicle_id": 34,
             "vehicle_name": "HYUNDAI HB20S - VISION",
-            "num_manutencoes": 0,
+            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -762,54 +828,6 @@
             "vehicle_id": 37,
             "vehicle_name": "BYD DOLPHIN GS",
             "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 6,
-            "vehicle_name": "VOYAGE",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 8,
-            "vehicle_name": "PULSE 2024",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 10,
-            "vehicle_name": "PULSE 22",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 11,
-            "vehicle_name": "MOBI 24",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 23,
-            "vehicle_name": "VW POLO TRACK CINZA 24",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 24,
-            "vehicle_name": "HYUNDAI HB20 VISION",
-            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1171,6 +1189,16 @@
         "frota": {
           "depreciacao": [
             {
+              "vehicle_id": 37,
+              "vehicle_name": "BYD DOLPHIN GS",
+              "ano_fabricacao": 2027,
+              "plate": "UQZ0H38",
+              "valor_compra": 139990,
+              "dataCompra": "2026-10-20T00:00:00.000Z",
+              "valor_atual_estimado": 137410.91,
+              "depreciacao_acumulada": 2579.09
+            },
+            {
               "vehicle_id": 36,
               "vehicle_name": "TOYOTA COROLLA XEI",
               "ano_fabricacao": 2023,
@@ -1339,25 +1367,15 @@
               "dataCompra": "2025-07-27T00:00:00.000Z",
               "valor_atual_estimado": 20051.67,
               "depreciacao_acumulada": 6948.33
-            },
-            {
-              "vehicle_id": 37,
-              "vehicle_name": "BYD DOLPHIN GS",
-              "ano_fabricacao": 2027,
-              "plate": "UQZ0H38",
-              "valor_compra": 0,
-              "dataCompra": null,
-              "valor_atual_estimado": 0,
-              "depreciacao_acumulada": 0
             }
           ],
-          "valor_frota_atual": 658013.3500000001,
-          "equity_estimado": 673489.3800000001,
-          "saldo_caixa": 15476.03
+          "valor_frota_atual": 795424.2600000001,
+          "equity_estimado": 808400.2900000002,
+          "saldo_caixa": 12976.03
         },
         "crescimento_mom": 4.91,
         "crescimento_anual": 1155.9,
-        "depreciacao_mensal": 13032.7,
+        "depreciacao_mensal": 15365.86,
         "receita_total": 40350,
         "receita_anterior_mes": 38460,
         "receita_ano_atual": 285089,
@@ -1371,53 +1389,53 @@
           "mes_num": 12,
           "ano": 2026,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 3613.58,
-          "total_saidas": 15661.56,
-          "saldo": 28471.44
+          "total_saidas": 16529.56,
+          "saldo": 30403.44
         },
         {
           "mes_label": "Janeiro/2027",
           "mes_num": 1,
           "ano": 2027,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 3151.65,
-          "total_saidas": 15199.63,
-          "saldo": 28933.37
+          "total_saidas": 16067.63,
+          "saldo": 30865.37
         },
         {
           "mes_label": "Fevereiro/2027",
           "mes_num": 2,
           "ano": 2027,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 14849.63,
-          "saldo": 29283.37
+          "total_saidas": 15717.63,
+          "saldo": 31215.37
         }
       ],
       "totais": {
-        "receita": 132399,
-        "imposto": 7943.94,
-        "manutencao": 28200,
+        "receita": 140799,
+        "imposto": 8447.94,
+        "manutencao": 30300,
         "custos": 9566.88,
-        "saidas": 45710.82,
-        "saldo": 86688.18
+        "saidas": 48314.82,
+        "saldo": 92484.18
       },
-      "receita_semanal_base": 9400,
+      "receita_semanal_base": 10100,
       "receita_mensal_fixa_base": 6533
     },
     "projecao6": {
@@ -1427,95 +1445,95 @@
           "mes_num": 12,
           "ano": 2026,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 3613.58,
-          "total_saidas": 15661.56,
-          "saldo": 28471.44
+          "total_saidas": 16529.56,
+          "saldo": 30403.44
         },
         {
           "mes_label": "Janeiro/2027",
           "mes_num": 1,
           "ano": 2027,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 3151.65,
-          "total_saidas": 15199.63,
-          "saldo": 28933.37
+          "total_saidas": 16067.63,
+          "saldo": 30865.37
         },
         {
           "mes_label": "Fevereiro/2027",
           "mes_num": 2,
           "ano": 2027,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 14849.63,
-          "saldo": 29283.37
+          "total_saidas": 15717.63,
+          "saldo": 31215.37
         },
         {
           "mes_label": "Março/2027",
           "mes_num": 3,
           "ano": 2027,
           "segundas_no_mes": 5,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 53533,
-          "imposto_das": 3211.98,
-          "manutencao": 11750,
+          "projecao_receita": 57033,
+          "imposto_das": 3421.98,
+          "manutencao": 12625,
           "custos_planejados": 2801.65,
-          "total_saidas": 17763.63,
-          "saldo": 35769.37
+          "total_saidas": 18848.63,
+          "saldo": 38184.37
         },
         {
           "mes_label": "Abril/2027",
           "mes_num": 4,
           "ano": 2027,
           "segundas_no_mes": 4,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 44133,
-          "imposto_das": 2647.98,
-          "manutencao": 9400,
+          "projecao_receita": 46933,
+          "imposto_das": 2815.98,
+          "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 14849.63,
-          "saldo": 29283.37
+          "total_saidas": 15717.63,
+          "saldo": 31215.37
         },
         {
           "mes_label": "Maio/2027",
           "mes_num": 5,
           "ano": 2027,
           "segundas_no_mes": 5,
-          "receita_semanal_base": 9400,
+          "receita_semanal_base": 10100,
           "receita_mensal_fixa": 6533,
-          "projecao_receita": 53533,
-          "imposto_das": 3211.98,
-          "manutencao": 11750,
+          "projecao_receita": 57033,
+          "imposto_das": 3421.98,
+          "manutencao": 12625,
           "custos_planejados": 2801.65,
-          "total_saidas": 17763.63,
-          "saldo": 35769.37
+          "total_saidas": 18848.63,
+          "saldo": 38184.37
         }
       ],
       "totais": {
-        "receita": 283598,
-        "imposto": 17015.88,
-        "manutencao": 61100,
+        "receita": 301798,
+        "imposto": 18107.88,
+        "manutencao": 65650,
         "custos": 17971.83,
-        "saidas": 96087.71,
-        "saldo": 187510.29
+        "saidas": 101729.71,
+        "saldo": 200068.29
       },
-      "receita_semanal_base": 9400,
+      "receita_semanal_base": 10100,
       "receita_mensal_fixa_base": 6533
     }
   }
