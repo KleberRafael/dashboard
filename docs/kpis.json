@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-01T20:48:51.642Z",
-  "gerado_em_label": "01/12/2026, 17:48",
+  "gerado_em": "2026-12-01T21:15:36.111Z",
+  "gerado_em_label": "01/12/2026, 18:15",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -17,12 +17,6 @@
       "multas_por_veiculo": [],
       "manutencoes_por_veiculo": [],
       "detalhes_gerais": []
-    },
-    "accounting": {
-      "receita_total": 354841.15,
-      "despesa_total": 333316.88999999984,
-      "saldo": 21524.260000000184,
-      "lancamentos": 1096
     },
     "kpis": {
       "periodo": {
@@ -1112,6 +1106,12 @@
         "receita_ano_atual": 290256,
         "receita_ano_anterior": 22700
       }
+    },
+    "accounting": {
+      "receita_total": 354841.15,
+      "despesa_total": 333316.88999999984,
+      "saldo": 21524.260000000184,
+      "lancamentos": 1096
     },
     "projecao3": {
       "meses": [
