@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-01T15:15:36.108Z",
-  "gerado_em_label": "01/12/2026, 12:15",
+  "gerado_em": "2026-12-01T15:48:51.654Z",
+  "gerado_em_label": "01/12/2026, 12:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -19,10 +19,10 @@
       "detalhes_gerais": []
     },
     "accounting": {
-      "receita_total": 354769.65,
-      "despesa_total": 331446.38999999996,
-      "saldo": 23323.260000000068,
-      "lancamentos": 1091
+      "receita_total": 354841.15,
+      "despesa_total": 333316.88999999984,
+      "saldo": 21524.260000000184,
+      "lancamentos": 1096
     },
     "kpis": {
       "periodo": {
@@ -34,19 +34,19 @@
       "fase1": {
         "fluxo_caixa": {
           "proj_30d": {
-            "receita": 17832.41,
+            "receita": 18860.93,
             "despesa": 17963.58,
-            "saldo": -131.1700000000019
+            "saldo": 897.3499999999985
           },
           "proj_60d": {
-            "receita": 17832.41,
+            "receita": 18860.93,
             "despesa": 21115.230000000003,
-            "saldo": -3282.8200000000033
+            "saldo": -2254.300000000003
           },
           "proj_90d": {
-            "receita": 17832.41,
+            "receita": 18860.93,
             "despesa": 26718.530000000006,
-            "saldo": -8886.120000000006
+            "saldo": -7857.600000000006
           }
         },
         "roi_por_veiculo": [
@@ -56,10 +56,10 @@
             "plate": "SYI0A86",
             "valor_compra": 27850,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 31118.14,
+            "total_receita_acumulada": 31218.14,
             "investimento_total": 27850,
-            "lucro_acumulado": 3268.14,
-            "roi_pct": 11.73
+            "lucro_acumulado": 3368.14,
+            "roi_pct": 12.09
           },
           {
             "vehicle_id": 6,
@@ -78,10 +78,10 @@
             "plate": "RTZ1G00",
             "valor_compra": 41490,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 25650.01,
+            "total_receita_acumulada": 25700.01,
             "investimento_total": 41490,
-            "lucro_acumulado": -15839.99,
-            "roi_pct": -38.18
+            "lucro_acumulado": -15789.99,
+            "roi_pct": -38.06
           },
           {
             "vehicle_id": 27,
@@ -122,10 +122,10 @@
             "plate": "SUD7A35",
             "valor_compra": 70278,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 33102.92,
+            "total_receita_acumulada": 32402.92,
             "investimento_total": 70278,
-            "lucro_acumulado": -37175.08,
-            "roi_pct": -52.9
+            "lucro_acumulado": -37875.08,
+            "roi_pct": -53.89
           },
           {
             "vehicle_id": 30,
@@ -166,10 +166,10 @@
             "plate": "RUS8I59",
             "valor_compra": 52331.35,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 12300,
+            "total_receita_acumulada": 12200,
             "investimento_total": 52331.35,
-            "lucro_acumulado": -40031.35,
-            "roi_pct": -76.5
+            "lucro_acumulado": -40131.35,
+            "roi_pct": -76.69
           },
           {
             "vehicle_id": 32,
@@ -295,6 +295,17 @@
             "daily_rate": 142.85,
             "receita_realizada": 999.95,
             "receita_perdida_ociosidade": 3428.4
+          },
+          {
+            "vehicle_id": 37,
+            "vehicle_name": "BYD DOLPHIN GS",
+            "plate": "UQZ0H38",
+            "dias_alugados": 7,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 22.6,
+            "daily_rate": 171.42,
+            "receita_realizada": 1199.94,
+            "receita_perdida_ociosidade": 4114.08
           },
           {
             "vehicle_id": 29,
@@ -438,17 +449,6 @@
             "daily_rate": 114.28,
             "receita_realizada": 0,
             "receita_perdida_ociosidade": 3542.68
-          },
-          {
-            "vehicle_id": 37,
-            "vehicle_name": "BYD DOLPHIN GS",
-            "plate": "UQZ0H38",
-            "dias_alugados": 0,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 0,
-            "daily_rate": 171.42,
-            "receita_realizada": 0,
-            "receita_perdida_ociosidade": 5314.02
           }
         ],
         "manutencao_por_veiculo": [
@@ -820,11 +820,11 @@
           {
             "customer_id": 28,
             "customer_name": "RENATO SILVA RAFAEL",
-            "num_locacoes": 20,
-            "ltv": 13971,
-            "ticket_medio": 698.55,
+            "num_locacoes": 21,
+            "ltv": 15171,
+            "ticket_medio": 722.428571,
             "primeira_locacao": "2026-07-09T00:00:00.000Z",
-            "ultima_locacao": "2026-11-23T00:00:00.000Z"
+            "ultima_locacao": "2026-11-30T00:00:00.000Z"
           },
           {
             "customer_id": 1030,
@@ -1110,15 +1110,15 @@
             }
           ],
           "valor_frota_atual": 780769.83,
-          "equity_estimado": 802645.86,
-          "saldo_caixa": 21876.03
+          "equity_estimado": 800846.86,
+          "saldo_caixa": 20077.03
         },
-        "crescimento_mom": -91.28,
-        "crescimento_anual": 1192.02,
+        "crescimento_mom": -91.49,
+        "crescimento_anual": 1197.31,
         "depreciacao_mensal": 15365.86,
         "receita_total": 4233,
-        "receita_anterior_mes": 48550,
-        "receita_ano_atual": 293289,
+        "receita_anterior_mes": 49750,
+        "receita_ano_atual": 294489,
         "receita_ano_anterior": 22700
       }
     },
