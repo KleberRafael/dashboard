@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-01T21:15:36.111Z",
-  "gerado_em_label": "01/12/2026, 18:15",
+  "gerado_em": "2026-12-04T14:48:51.705Z",
+  "gerado_em_label": "04/12/2026, 11:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -11,12 +11,47 @@
       "receita_total": 0,
       "despesas_gerais": 0,
       "despesas_veiculos": 0,
-      "investimento_total": 0,
+      "investimento_total": 783,
       "lucro_liquido": 0,
-      "despesas_por_veiculo": [],
+      "despesas_por_veiculo": [
+        {
+          "vehicle_id": 11,
+          "total": 580,
+          "classificacao": "Investimento"
+        },
+        {
+          "vehicle_id": 35,
+          "total": 163,
+          "classificacao": "Investimento"
+        },
+        {
+          "vehicle_id": 36,
+          "total": 40,
+          "classificacao": "Investimento"
+        }
+      ],
       "multas_por_veiculo": [],
-      "manutencoes_por_veiculo": [],
+      "manutencoes_por_veiculo": [
+        {
+          "vehicle_id": 11,
+          "total": 580
+        },
+        {
+          "vehicle_id": 35,
+          "total": 163
+        },
+        {
+          "vehicle_id": 36,
+          "total": 40
+        }
+      ],
       "detalhes_gerais": []
+    },
+    "accounting": {
+      "receita_total": 354841.15,
+      "despesa_total": 334099.88999999984,
+      "saldo": 20741.260000000184,
+      "lancamentos": 1100
     },
     "kpis": {
       "periodo": {
@@ -28,19 +63,19 @@
       "fase1": {
         "fluxo_caixa": {
           "proj_30d": {
-            "receita": 18860.93,
-            "despesa": 17963.58,
-            "saldo": 897.3499999999985
+            "receita": 12032.78,
+            "despesa": 21115.230000000003,
+            "saldo": -9082.450000000003
           },
           "proj_60d": {
-            "receita": 18860.93,
-            "despesa": 21115.230000000003,
-            "saldo": -2254.300000000003
+            "receita": 12032.78,
+            "despesa": 23916.880000000005,
+            "saldo": -11884.100000000004
           },
           "proj_90d": {
-            "receita": 18860.93,
+            "receita": 12032.78,
             "despesa": 26718.530000000006,
-            "saldo": -7857.600000000006
+            "saldo": -14685.750000000005
           }
         },
         "roi_por_veiculo": [
@@ -473,7 +508,7 @@
           {
             "vehicle_id": 11,
             "vehicle_name": "MOBI 24",
-            "num_manutencoes": 0,
+            "num_manutencoes": 2,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -569,7 +604,7 @@
           {
             "vehicle_id": 35,
             "vehicle_name": "FIAT MOBI LIKE",
-            "num_manutencoes": 0,
+            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -577,7 +612,7 @@
           {
             "vehicle_id": 36,
             "vehicle_name": "TOYOTA COROLLA XEI",
-            "num_manutencoes": 0,
+            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1095,8 +1130,8 @@
             }
           ],
           "valor_frota_atual": 780769.83,
-          "equity_estimado": 800846.86,
-          "saldo_caixa": 20077.03
+          "equity_estimado": 800063.86,
+          "saldo_caixa": 19294.03
         },
         "crescimento_mom": -100,
         "crescimento_anual": 1178.66,
@@ -1106,12 +1141,6 @@
         "receita_ano_atual": 290256,
         "receita_ano_anterior": 22700
       }
-    },
-    "accounting": {
-      "receita_total": 354841.15,
-      "despesa_total": 333316.88999999984,
-      "saldo": 21524.260000000184,
-      "lancamentos": 1096
     },
     "projecao3": {
       "meses": [
