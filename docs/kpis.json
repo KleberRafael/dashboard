@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-10T19:48:51.702Z",
-  "gerado_em_label": "10/12/2026, 16:48",
+  "gerado_em": "2026-12-10T20:44:53.665Z",
+  "gerado_em_label": "10/12/2026, 17:44",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -8,11 +8,11 @@
   "erros": null,
   "dados": {
     "finance": {
-      "receita_total": 14333,
+      "receita_total": 12700,
       "despesas_gerais": 613.59,
       "despesas_veiculos": 1533,
       "investimento_total": 2590,
-      "lucro_liquido": 12186.41,
+      "lucro_liquido": 10553.41,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -122,14 +122,14 @@
             "saldo": -11729.640000000003
           },
           "proj_60d": {
-            "receita": 28734.39,
+            "receita": 21271.03,
             "despesa": 23916.880000000005,
-            "saldo": 4817.509999999995
+            "saldo": -2645.850000000006
           },
           "proj_90d": {
-            "receita": 28734.39,
+            "receita": 21271.03,
             "despesa": 26718.530000000006,
-            "saldo": 2015.8599999999933
+            "saldo": -5447.500000000007
           }
         },
         "roi_por_veiculo": [
@@ -468,17 +468,6 @@
             "receita_perdida_ociosidade": 1600
           },
           {
-            "vehicle_id": 6,
-            "vehicle_name": "VOYAGE",
-            "plate": "RNP5I35",
-            "dias_alugados": 15,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 48.4,
-            "daily_rate": 100,
-            "receita_realizada": 1500,
-            "receita_perdida_ociosidade": 1600
-          },
-          {
             "vehicle_id": 29,
             "vehicle_name": "HYUNDAI HB20 LIMITED",
             "plate": "RUS8I59",
@@ -501,6 +490,28 @@
             "receita_perdida_ociosidade": 1600
           },
           {
+            "vehicle_id": 28,
+            "vehicle_name": "HYUNDAI HB20 COMFORT",
+            "plate": "RUX5A20",
+            "dias_alugados": 8,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 25.8,
+            "daily_rate": 100,
+            "receita_realizada": 800,
+            "receita_perdida_ociosidade": 2300
+          },
+          {
+            "vehicle_id": 6,
+            "vehicle_name": "VOYAGE",
+            "plate": "RNP5I35",
+            "dias_alugados": 7,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 22.6,
+            "daily_rate": 100,
+            "receita_realizada": 700,
+            "receita_perdida_ociosidade": 2400
+          },
+          {
             "vehicle_id": 8,
             "vehicle_name": "PULSE 2024",
             "plate": "SJE3H43",
@@ -510,17 +521,6 @@
             "daily_rate": 114.28,
             "receita_realizada": 0,
             "receita_perdida_ociosidade": 3542.68
-          },
-          {
-            "vehicle_id": 28,
-            "vehicle_name": "HYUNDAI HB20 COMFORT",
-            "plate": "RUX5A20",
-            "dias_alugados": 0,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 0,
-            "daily_rate": 100,
-            "receita_realizada": 0,
-            "receita_perdida_ociosidade": 3100
           },
           {
             "vehicle_id": 34,
@@ -693,8 +693,8 @@
               "vehicle_id": 35,
               "vehicle_name": "FIAT MOBI LIKE",
               "num_locacoes": 1,
-              "ticket_medio_veiculo": 4233,
-              "receita_total_veiculo": 4233
+              "ticket_medio_veiculo": 2600,
+              "receita_total_veiculo": 2600
             },
             {
               "vehicle_id": 37,
@@ -816,7 +816,7 @@
               "receita_total_veiculo": 0
             }
           ],
-          "geral": 1023.7857142857143
+          "geral": 907.1428571428571
         },
         "ltv_clientes": [
           {
@@ -922,8 +922,8 @@
             "customer_id": 1034,
             "customer_name": "TRS CONSULTORIA EM SEGURANÇA LTDA",
             "num_locacoes": 4,
-            "ltv": 12033,
-            "ticket_medio": 3008.25,
+            "ltv": 10400,
+            "ticket_medio": 2600,
             "primeira_locacao": "2026-08-10T00:00:00.000Z",
             "ultima_locacao": "2026-12-08T00:00:00.000Z"
           },
@@ -1187,12 +1187,12 @@
           "equity_estimado": 807685.2699999999,
           "saldo_caixa": 26915.44
         },
-        "crescimento_mom": -71.59,
-        "crescimento_anual": 1244.89,
+        "crescimento_mom": -74.83,
+        "crescimento_anual": 1237.69,
         "depreciacao_mensal": 15365.86,
-        "receita_total": 14333,
+        "receita_total": 12700,
         "receita_anterior_mes": 50450,
-        "receita_ano_atual": 305289,
+        "receita_ano_atual": 303656,
         "receita_ano_anterior": 22700
       }
     },
@@ -1204,13 +1204,13 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 3151.65,
-          "total_saidas": 16067.63,
-          "saldo": 30865.37
+          "total_saidas": 15969.65,
+          "saldo": 29330.35
         },
         {
           "mes_label": "Fevereiro/2027",
@@ -1218,13 +1218,13 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 15717.63,
-          "saldo": 31215.37
+          "total_saidas": 15619.65,
+          "saldo": 29680.35
         },
         {
           "mes_label": "Março/2027",
@@ -1232,25 +1232,25 @@
           "ano": 2027,
           "segundas_no_mes": 5,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 57033,
-          "imposto_das": 3421.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 55400,
+          "imposto_das": 3324,
           "manutencao": 12625,
           "custos_planejados": 2801.65,
-          "total_saidas": 18848.63,
-          "saldo": 38184.37
+          "total_saidas": 18750.65,
+          "saldo": 36649.35
         }
       ],
       "totais": {
-        "receita": 150899,
-        "imposto": 9053.94,
+        "receita": 146000,
+        "imposto": 8760,
         "manutencao": 32825,
         "custos": 8754.95,
-        "saidas": 50633.89,
-        "saldo": 100265.11
+        "saidas": 50339.95,
+        "saldo": 95660.05
       },
       "receita_semanal_base": 10100,
-      "receita_mensal_fixa_base": 6533
+      "receita_mensal_fixa_base": 4900
     },
     "projecao6": {
       "meses": [
@@ -1260,13 +1260,13 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 3151.65,
-          "total_saidas": 16067.63,
-          "saldo": 30865.37
+          "total_saidas": 15969.65,
+          "saldo": 29330.35
         },
         {
           "mes_label": "Fevereiro/2027",
@@ -1274,13 +1274,13 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 15717.63,
-          "saldo": 31215.37
+          "total_saidas": 15619.65,
+          "saldo": 29680.35
         },
         {
           "mes_label": "Março/2027",
@@ -1288,13 +1288,13 @@
           "ano": 2027,
           "segundas_no_mes": 5,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 57033,
-          "imposto_das": 3421.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 55400,
+          "imposto_das": 3324,
           "manutencao": 12625,
           "custos_planejados": 2801.65,
-          "total_saidas": 18848.63,
-          "saldo": 38184.37
+          "total_saidas": 18750.65,
+          "saldo": 36649.35
         },
         {
           "mes_label": "Abril/2027",
@@ -1302,13 +1302,13 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 15717.63,
-          "saldo": 31215.37
+          "total_saidas": 15619.65,
+          "saldo": 29680.35
         },
         {
           "mes_label": "Maio/2027",
@@ -1316,13 +1316,13 @@
           "ano": 2027,
           "segundas_no_mes": 5,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 57033,
-          "imposto_das": 3421.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 55400,
+          "imposto_das": 3324,
           "manutencao": 12625,
           "custos_planejados": 2801.65,
-          "total_saidas": 18848.63,
-          "saldo": 38184.37
+          "total_saidas": 18750.65,
+          "saldo": 36649.35
         },
         {
           "mes_label": "Junho/2027",
@@ -1330,25 +1330,25 @@
           "ano": 2027,
           "segundas_no_mes": 4,
           "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 6533,
-          "projecao_receita": 46933,
-          "imposto_das": 2815.98,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
           "manutencao": 10100,
           "custos_planejados": 2801.65,
-          "total_saidas": 15717.63,
-          "saldo": 31215.37
+          "total_saidas": 15619.65,
+          "saldo": 29680.35
         }
       ],
       "totais": {
-        "receita": 301798,
-        "imposto": 18107.88,
+        "receita": 292000,
+        "imposto": 17520,
         "manutencao": 65650,
         "custos": 17159.9,
-        "saidas": 100917.78,
-        "saldo": 200880.22
+        "saidas": 100329.9,
+        "saldo": 191670.1
       },
       "receita_semanal_base": 10100,
-      "receita_mensal_fixa_base": 6533
+      "receita_mensal_fixa_base": 4900
     }
   }
 }
