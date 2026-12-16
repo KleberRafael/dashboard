@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T19:12:06.846Z",
-  "gerado_em_label": "16/12/2026, 16:12",
+  "gerado_em": "2026-12-16T19:48:56.289Z",
+  "gerado_em_label": "16/12/2026, 16:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -130,12 +130,6 @@
           "vehicle_id": null
         }
       ]
-    },
-    "accounting": {
-      "receita_total": 406163.14999999997,
-      "despesa_total": 401366.0699999999,
-      "saldo": 4797.0800000000745,
-      "lancamentos": 1141
     },
     "kpis": {
       "periodo": {
@@ -1281,6 +1275,12 @@
         "receita_ano_atual": 311806,
         "receita_ano_anterior": 22700
       }
+    },
+    "accounting": {
+      "receita_total": 406163.14999999997,
+      "despesa_total": 401366.0699999999,
+      "saldo": 4797.0800000000745,
+      "lancamentos": 1141
     },
     "projecao3": {
       "meses": [
