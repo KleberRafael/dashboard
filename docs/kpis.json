@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T21:12:06.884Z",
-  "gerado_em_label": "16/12/2026, 18:12",
+  "gerado_em": "2026-12-16T21:48:51.650Z",
+  "gerado_em_label": "16/12/2026, 18:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -145,62 +145,6 @@
       "despesa_total": 402356.0699999999,
       "saldo": 3807.0800000000745,
       "lancamentos": 1143
-    },
-    "projecao3": {
-      "meses": [
-        {
-          "mes_label": "Janeiro/2027",
-          "mes_num": 1,
-          "ano": 2027,
-          "segundas_no_mes": 4,
-          "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 4900,
-          "projecao_receita": 45300,
-          "imposto_das": 2718,
-          "manutencao": 10100,
-          "custos_planejados": 3151.65,
-          "total_saidas": 15969.65,
-          "saldo": 29330.35
-        },
-        {
-          "mes_label": "Fevereiro/2027",
-          "mes_num": 2,
-          "ano": 2027,
-          "segundas_no_mes": 4,
-          "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 4900,
-          "projecao_receita": 45300,
-          "imposto_das": 2718,
-          "manutencao": 10100,
-          "custos_planejados": 2801.65,
-          "total_saidas": 15619.65,
-          "saldo": 29680.35
-        },
-        {
-          "mes_label": "Março/2027",
-          "mes_num": 3,
-          "ano": 2027,
-          "segundas_no_mes": 5,
-          "receita_semanal_base": 10100,
-          "receita_mensal_fixa": 4900,
-          "projecao_receita": 55400,
-          "imposto_das": 3324,
-          "manutencao": 12625,
-          "custos_planejados": 2801.65,
-          "total_saidas": 18750.65,
-          "saldo": 36649.35
-        }
-      ],
-      "totais": {
-        "receita": 146000,
-        "imposto": 8760,
-        "manutencao": 32825,
-        "custos": 8754.95,
-        "saidas": 50339.95,
-        "saldo": 95660.05
-      },
-      "receita_semanal_base": 10100,
-      "receita_mensal_fixa_base": 4900
     },
     "kpis": {
       "periodo": {
@@ -1346,6 +1290,62 @@
         "receita_ano_atual": 311806,
         "receita_ano_anterior": 22700
       }
+    },
+    "projecao3": {
+      "meses": [
+        {
+          "mes_label": "Janeiro/2027",
+          "mes_num": 1,
+          "ano": 2027,
+          "segundas_no_mes": 4,
+          "receita_semanal_base": 10100,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
+          "manutencao": 10100,
+          "custos_planejados": 3151.65,
+          "total_saidas": 15969.65,
+          "saldo": 29330.35
+        },
+        {
+          "mes_label": "Fevereiro/2027",
+          "mes_num": 2,
+          "ano": 2027,
+          "segundas_no_mes": 4,
+          "receita_semanal_base": 10100,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 45300,
+          "imposto_das": 2718,
+          "manutencao": 10100,
+          "custos_planejados": 2801.65,
+          "total_saidas": 15619.65,
+          "saldo": 29680.35
+        },
+        {
+          "mes_label": "Março/2027",
+          "mes_num": 3,
+          "ano": 2027,
+          "segundas_no_mes": 5,
+          "receita_semanal_base": 10100,
+          "receita_mensal_fixa": 4900,
+          "projecao_receita": 55400,
+          "imposto_das": 3324,
+          "manutencao": 12625,
+          "custos_planejados": 2801.65,
+          "total_saidas": 18750.65,
+          "saldo": 36649.35
+        }
+      ],
+      "totais": {
+        "receita": 146000,
+        "imposto": 8760,
+        "manutencao": 32825,
+        "custos": 8754.95,
+        "saidas": 50339.95,
+        "saldo": 95660.05
+      },
+      "receita_semanal_base": 10100,
+      "receita_mensal_fixa_base": 4900
     },
     "projecao6": {
       "meses": [
