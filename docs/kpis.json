@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T19:48:56.289Z",
-  "gerado_em_label": "16/12/2026, 16:48",
+  "gerado_em": "2026-12-16T20:48:51.658Z",
+  "gerado_em_label": "16/12/2026, 17:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -10,9 +10,9 @@
     "finance": {
       "receita_total": 20850,
       "despesas_gerais": 62823.19,
-      "despesas_veiculos": 4473,
-      "investimento_total": 752.99,
-      "lucro_liquido": -46446.19,
+      "despesas_veiculos": 4693,
+      "investimento_total": 1522.99,
+      "lucro_liquido": -46666.19,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -30,6 +30,11 @@
           "classificacao": "Despesa"
         },
         {
+          "vehicle_id": 34,
+          "total": 220,
+          "classificacao": "Despesa"
+        },
+        {
           "vehicle_id": 35,
           "total": 163,
           "classificacao": "Despesa"
@@ -41,7 +46,7 @@
         },
         {
           "vehicle_id": 38,
-          "total": 752.99,
+          "total": 1522.99,
           "classificacao": "Investimento"
         }
       ],
@@ -60,6 +65,10 @@
           "total": 2590
         },
         {
+          "vehicle_id": 34,
+          "total": 220
+        },
+        {
           "vehicle_id": 35,
           "total": 163
         },
@@ -69,7 +78,7 @@
         },
         {
           "vehicle_id": 38,
-          "total": 752.99
+          "total": 1522.99
         }
       ],
       "detalhes_gerais": [
@@ -130,6 +139,12 @@
           "vehicle_id": null
         }
       ]
+    },
+    "accounting": {
+      "receita_total": 406163.14999999997,
+      "despesa_total": 402356.0699999999,
+      "saldo": 3807.0800000000745,
+      "lancamentos": 1143
     },
     "kpis": {
       "periodo": {
@@ -680,7 +695,7 @@
           {
             "vehicle_id": 34,
             "vehicle_name": "HYUNDAI HB20S - VISION",
-            "num_manutencoes": 0,
+            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -712,7 +727,7 @@
           {
             "vehicle_id": 38,
             "vehicle_name": "NISSAN KICKS",
-            "num_manutencoes": 2,
+            "num_manutencoes": 3,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1264,8 +1279,8 @@
             }
           ],
           "valor_frota_atual": 833089.83,
-          "equity_estimado": 836439.6799999999,
-          "saldo_caixa": 3349.85
+          "equity_estimado": 835449.6799999999,
+          "saldo_caixa": 2359.85
         },
         "crescimento_mom": -58.67,
         "crescimento_anual": 1273.59,
@@ -1275,12 +1290,6 @@
         "receita_ano_atual": 311806,
         "receita_ano_anterior": 22700
       }
-    },
-    "accounting": {
-      "receita_total": 406163.14999999997,
-      "despesa_total": 401366.0699999999,
-      "saldo": 4797.0800000000745,
-      "lancamentos": 1141
     },
     "projecao3": {
       "meses": [
