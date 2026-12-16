@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T17:48:51.692Z",
-  "gerado_em_label": "16/12/2026, 14:48",
+  "gerado_em": "2026-12-16T18:12:06.844Z",
+  "gerado_em_label": "16/12/2026, 15:12",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -9,10 +9,10 @@
   "dados": {
     "finance": {
       "receita_total": 20850,
-      "despesas_gerais": 7239.61,
+      "despesas_gerais": 62823.19,
       "despesas_veiculos": 4473,
-      "investimento_total": 0,
-      "lucro_liquido": 9137.39,
+      "investimento_total": 752.99,
+      "lucro_liquido": -46446.19,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -38,6 +38,11 @@
           "vehicle_id": 36,
           "total": 390,
           "classificacao": "Despesa"
+        },
+        {
+          "vehicle_id": 38,
+          "total": 752.99,
+          "classificacao": "Investimento"
         }
       ],
       "multas_por_veiculo": [],
@@ -61,14 +66,32 @@
         {
           "vehicle_id": 36,
           "total": 390
+        },
+        {
+          "vehicle_id": 38,
+          "total": 752.99
         }
       ],
       "detalhes_gerais": [
+        {
+          "id": 7277,
+          "description": "FINANCIAMENTO BYD - 1A PARCELA",
+          "amount": 3263.58,
+          "date": "2026-12-16T00:00:00.000Z",
+          "vehicle_id": null
+        },
         {
           "id": 7274,
           "description": "CARTÃO CRÉDITO (SEGUROS + ML)",
           "amount": 6626.02,
           "date": "2026-12-15T00:00:00.000Z",
+          "vehicle_id": null
+        },
+        {
+          "id": 7278,
+          "description": "COMPRA NISSAN KICKS LEILÃO",
+          "amount": 52320,
+          "date": "2026-12-11T00:00:00.000Z",
           "vehicle_id": null
         },
         {
@@ -109,10 +132,10 @@
       ]
     },
     "accounting": {
-      "receita_total": 373588.14999999997,
-      "despesa_total": 345029.4999999999,
-      "saldo": 28558.65000000008,
-      "lancamentos": 1136
+      "receita_total": 406163.14999999997,
+      "despesa_total": 401366.0699999999,
+      "saldo": 4797.0800000000745,
+      "lancamentos": 1141
     },
     "kpis": {
       "periodo": {
@@ -125,18 +148,18 @@
         "fluxo_caixa": {
           "proj_30d": {
             "receita": 17121.12,
-            "despesa": 21115.230000000003,
-            "saldo": -3994.110000000004
+            "despesa": 17851.65,
+            "saldo": -730.5300000000025
           },
           "proj_60d": {
             "receita": 17121.12,
-            "despesa": 23916.880000000005,
-            "saldo": -6795.760000000006
+            "despesa": 20653.300000000003,
+            "saldo": -3532.180000000004
           },
           "proj_90d": {
             "receita": 17121.12,
-            "despesa": 26718.530000000006,
-            "saldo": -9597.410000000007
+            "despesa": 23454.950000000004,
+            "saldo": -6333.830000000005
           }
         },
         "roi_por_veiculo": [
@@ -146,21 +169,10 @@
             "plate": "SYI0A86",
             "valor_compra": 27850,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 32618.14,
+            "total_receita_acumulada": 32818.14,
             "investimento_total": 27850,
-            "lucro_acumulado": 4768.14,
-            "roi_pct": 17.12
-          },
-          {
-            "vehicle_id": 38,
-            "vehicle_name": "NISSAN KICKS",
-            "plate": "SDF7F28",
-            "valor_compra": 0,
-            "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 0,
-            "investimento_total": 0,
-            "lucro_acumulado": 0,
-            "roi_pct": 0
+            "lucro_acumulado": 4968.14,
+            "roi_pct": 17.84
           },
           {
             "vehicle_id": 10,
@@ -168,10 +180,10 @@
             "plate": "RTZ1G00",
             "valor_compra": 41490,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 27225.01,
+            "total_receita_acumulada": 27350.01,
             "investimento_total": 41490,
-            "lucro_acumulado": -14264.99,
-            "roi_pct": -34.38
+            "lucro_acumulado": -14139.99,
+            "roi_pct": -34.08
           },
           {
             "vehicle_id": 6,
@@ -190,10 +202,10 @@
             "plate": "SIT7E16",
             "valor_compra": 49177.5,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 29704,
+            "total_receita_acumulada": 30454,
             "investimento_total": 49177.5,
-            "lucro_acumulado": -19473.5,
-            "roi_pct": -39.6
+            "lucro_acumulado": -18723.5,
+            "roi_pct": -38.07
           },
           {
             "vehicle_id": 24,
@@ -256,10 +268,10 @@
             "plate": "SWN1D86",
             "valor_compra": 38000,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 12371.24,
+            "total_receita_acumulada": 12671.24,
             "investimento_total": 38000,
-            "lucro_acumulado": -25628.76,
-            "roi_pct": -67.44
+            "lucro_acumulado": -25328.76,
+            "roi_pct": -66.65
           },
           {
             "vehicle_id": 32,
@@ -344,10 +356,21 @@
             "plate": "UQZ0H38",
             "valor_compra": 139990,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 2400,
+            "total_receita_acumulada": 3600,
             "investimento_total": 139990,
-            "lucro_acumulado": -137590,
-            "roi_pct": -98.29
+            "lucro_acumulado": -136390,
+            "roi_pct": -97.43
+          },
+          {
+            "vehicle_id": 38,
+            "vehicle_name": "NISSAN KICKS",
+            "plate": "SDF7F28",
+            "valor_compra": 52320,
+            "total_despesas_acumuladas": 0,
+            "total_receita_acumulada": 0,
+            "investimento_total": 52320,
+            "lucro_acumulado": -52320,
+            "roi_pct": -100
           }
         ]
       },
@@ -695,7 +718,7 @@
           {
             "vehicle_id": 38,
             "vehicle_name": "NISSAN KICKS",
-            "num_manutencoes": 0,
+            "num_manutencoes": 2,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1086,6 +1109,16 @@
               "depreciacao_acumulada": 15091.41
             },
             {
+              "vehicle_id": 38,
+              "vehicle_name": "NISSAN KICKS",
+              "ano_fabricacao": 2024,
+              "plate": "SDF7F28",
+              "valor_compra": 52320,
+              "dataCompra": "2026-12-11T00:00:00.000Z",
+              "valor_atual_estimado": 52320,
+              "depreciacao_acumulada": 0
+            },
+            {
               "vehicle_id": 33,
               "vehicle_name": "HYUNDAI HB20S - VISION",
               "ano_fabricacao": 2022,
@@ -1234,25 +1267,15 @@
               "dataCompra": "2025-07-27T00:00:00.000Z",
               "valor_atual_estimado": 19682.25,
               "depreciacao_acumulada": 7317.75
-            },
-            {
-              "vehicle_id": 38,
-              "vehicle_name": "NISSAN KICKS",
-              "ano_fabricacao": 2024,
-              "plate": "SDF7F28",
-              "valor_compra": 0,
-              "dataCompra": null,
-              "valor_atual_estimado": 0,
-              "depreciacao_acumulada": 0
             }
           ],
-          "valor_frota_atual": 780769.83,
-          "equity_estimado": 807881.25,
-          "saldo_caixa": 27111.42
+          "valor_frota_atual": 833089.83,
+          "equity_estimado": 836439.6799999999,
+          "saldo_caixa": 3349.85
         },
         "crescimento_mom": -58.67,
         "crescimento_anual": 1273.59,
-        "depreciacao_mensal": 15365.86,
+        "depreciacao_mensal": 16237.86,
         "receita_total": 20850,
         "receita_anterior_mes": 50450,
         "receita_ano_atual": 311806,
