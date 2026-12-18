@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-18T19:48:51.687Z",
-  "gerado_em_label": "18/12/2026, 16:48",
+  "gerado_em": "2026-12-18T20:04:47.139Z",
+  "gerado_em_label": "18/12/2026, 17:04",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -10,9 +10,9 @@
     "finance": {
       "receita_total": 25100,
       "despesas_gerais": 63204.19,
-      "despesas_veiculos": 5053,
+      "despesas_veiculos": 5433,
       "investimento_total": 1522.99,
-      "lucro_liquido": -43157.19,
+      "lucro_liquido": -43537.19,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -31,7 +31,7 @@
         },
         {
           "vehicle_id": 28,
-          "total": 2590,
+          "total": 2970,
           "classificacao": "Despesa"
         },
         {
@@ -71,7 +71,7 @@
         },
         {
           "vehicle_id": 28,
-          "total": 2590
+          "total": 2970
         },
         {
           "vehicle_id": 34,
@@ -165,9 +165,9 @@
     },
     "accounting": {
       "receita_total": 410034.14999999997,
-      "despesa_total": 403097.0699999999,
-      "saldo": 6937.0800000000745,
-      "lancamentos": 1150
+      "despesa_total": 403477.0699999999,
+      "saldo": 6557.0800000000745,
+      "lancamentos": 1151
     },
     "kpis": {
       "periodo": {
@@ -620,6 +620,14 @@
         ],
         "manutencao_por_veiculo": [
           {
+            "vehicle_id": 28,
+            "vehicle_name": "HYUNDAI HB20 COMFORT",
+            "num_manutencoes": 2,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 1,
+            "receita_perdida_manutencao": 100
+          },
+          {
             "vehicle_id": 10,
             "vehicle_name": "PULSE 22",
             "num_manutencoes": 1,
@@ -668,9 +676,17 @@
             "receita_perdida_manutencao": 0
           },
           {
-            "vehicle_id": 28,
-            "vehicle_name": "HYUNDAI HB20 COMFORT",
-            "num_manutencoes": 1,
+            "vehicle_id": 6,
+            "vehicle_name": "VOYAGE",
+            "num_manutencoes": 0,
+            "media_dias_manutencao": 0,
+            "total_dias_parado": 0,
+            "receita_perdida_manutencao": 0
+          },
+          {
+            "vehicle_id": 8,
+            "vehicle_name": "PULSE 2024",
+            "num_manutencoes": 0,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -751,22 +767,6 @@
             "vehicle_id": 38,
             "vehicle_name": "NISSAN KICKS",
             "num_manutencoes": 3,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 6,
-            "vehicle_name": "VOYAGE",
-            "num_manutencoes": 0,
-            "media_dias_manutencao": 0,
-            "total_dias_parado": 0,
-            "receita_perdida_manutencao": 0
-          },
-          {
-            "vehicle_id": 8,
-            "vehicle_name": "PULSE 2024",
-            "num_manutencoes": 0,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1302,8 +1302,8 @@
             }
           ],
           "valor_frota_atual": 833089.83,
-          "equity_estimado": 838579.6799999999,
-          "saldo_caixa": 5489.85
+          "equity_estimado": 838199.6799999999,
+          "saldo_caixa": 5109.85
         },
         "crescimento_mom": -50.25,
         "crescimento_anual": 1292.32,
