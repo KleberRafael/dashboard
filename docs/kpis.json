@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-18T18:04:47.151Z",
-  "gerado_em_label": "18/12/2026, 15:04",
+  "gerado_em": "2026-12-18T18:48:51.657Z",
+  "gerado_em_label": "18/12/2026, 15:48",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -10,9 +10,9 @@
     "finance": {
       "receita_total": 25100,
       "despesas_gerais": 63204.19,
-      "despesas_veiculos": 4753,
+      "despesas_veiculos": 5053,
       "investimento_total": 1522.99,
-      "lucro_liquido": -42857.19,
+      "lucro_liquido": -43157.19,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -22,6 +22,11 @@
         {
           "vehicle_id": 11,
           "total": 580,
+          "classificacao": "Despesa"
+        },
+        {
+          "vehicle_id": 24,
+          "total": 300,
           "classificacao": "Despesa"
         },
         {
@@ -59,6 +64,10 @@
         {
           "vehicle_id": 11,
           "total": 580
+        },
+        {
+          "vehicle_id": 24,
+          "total": 300
         },
         {
           "vehicle_id": 28,
@@ -156,9 +165,9 @@
     },
     "accounting": {
       "receita_total": 410034.14999999997,
-      "despesa_total": 402797.0699999999,
-      "saldo": 7237.0800000000745,
-      "lancamentos": 1149
+      "despesa_total": 403097.0699999999,
+      "saldo": 6937.0800000000745,
+      "lancamentos": 1150
     },
     "kpis": {
       "periodo": {
@@ -637,7 +646,7 @@
           {
             "vehicle_id": 24,
             "vehicle_name": "HYUNDAI HB20 VISION",
-            "num_manutencoes": 0,
+            "num_manutencoes": 1,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -1293,8 +1302,8 @@
             }
           ],
           "valor_frota_atual": 833089.83,
-          "equity_estimado": 838879.6799999999,
-          "saldo_caixa": 5789.85
+          "equity_estimado": 838579.6799999999,
+          "saldo_caixa": 5489.85
         },
         "crescimento_mom": -50.25,
         "crescimento_anual": 1292.32,
