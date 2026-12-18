@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T22:48:51.799Z",
-  "gerado_em_label": "16/12/2026, 19:48",
+  "gerado_em": "2026-12-18T16:04:47.163Z",
+  "gerado_em_label": "18/12/2026, 13:04",
   "periodo": {
     "ano": 2026,
     "mes": 12
@@ -8,11 +8,11 @@
   "erros": null,
   "dados": {
     "finance": {
-      "receita_total": 20850,
-      "despesas_gerais": 62823.19,
-      "despesas_veiculos": 4693,
+      "receita_total": 25100,
+      "despesas_gerais": 63204.19,
+      "despesas_veiculos": 4753,
       "investimento_total": 1522.99,
-      "lucro_liquido": -46666.19,
+      "lucro_liquido": -42857.19,
       "despesas_por_veiculo": [
         {
           "vehicle_id": 10,
@@ -41,7 +41,7 @@
         },
         {
           "vehicle_id": 36,
-          "total": 390,
+          "total": 450,
           "classificacao": "Despesa"
         },
         {
@@ -74,7 +74,7 @@
         },
         {
           "vehicle_id": 36,
-          "total": 390
+          "total": 450
         },
         {
           "vehicle_id": 38,
@@ -82,6 +82,20 @@
         }
       ],
       "detalhes_gerais": [
+        {
+          "id": 7289,
+          "description": "CONTABILIDADE - CONTADOR",
+          "amount": 350,
+          "date": "2026-12-18T00:00:00.000Z",
+          "vehicle_id": null
+        },
+        {
+          "id": 7286,
+          "description": "UBER PARA PANCADA",
+          "amount": 31,
+          "date": "2026-12-17T00:00:00.000Z",
+          "vehicle_id": null
+        },
         {
           "id": 7277,
           "description": "FINANCIAMENTO BYD - 1A PARCELA",
@@ -141,10 +155,10 @@
       ]
     },
     "accounting": {
-      "receita_total": 406163.14999999997,
-      "despesa_total": 402356.0699999999,
-      "saldo": 3807.0800000000745,
-      "lancamentos": 1143
+      "receita_total": 410034.14999999997,
+      "despesa_total": 402797.0699999999,
+      "saldo": 7237.0800000000745,
+      "lancamentos": 1149
     },
     "kpis": {
       "periodo": {
@@ -156,19 +170,19 @@
       "fase1": {
         "fluxo_caixa": {
           "proj_30d": {
-            "receita": 17121.12,
-            "despesa": 17851.65,
-            "saldo": -730.5300000000025
+            "receita": 13242.57,
+            "despesa": 17501.65,
+            "saldo": -4259.080000000002
           },
           "proj_60d": {
-            "receita": 17121.12,
-            "despesa": 20653.300000000003,
-            "saldo": -3532.180000000004
+            "receita": 23428.24,
+            "despesa": 20303.300000000003,
+            "saldo": 3124.9399999999987
           },
           "proj_90d": {
-            "receita": 17121.12,
-            "despesa": 23454.950000000004,
-            "saldo": -6333.830000000005
+            "receita": 23428.24,
+            "despesa": 23104.950000000004,
+            "saldo": 323.28999999999724
           }
         },
         "roi_por_veiculo": [
@@ -195,6 +209,17 @@
             "roi_pct": -34.08
           },
           {
+            "vehicle_id": 27,
+            "vehicle_name": "FIAT CRONOS DRIVE",
+            "plate": "SIT7E16",
+            "valor_compra": 49177.5,
+            "total_despesas_acumuladas": 0,
+            "total_receita_acumulada": 31204,
+            "investimento_total": 49177.5,
+            "lucro_acumulado": -17973.5,
+            "roi_pct": -36.55
+          },
+          {
             "vehicle_id": 6,
             "vehicle_name": "VOYAGE",
             "plate": "RNP5I35",
@@ -204,17 +229,6 @@
             "investimento_total": 34150,
             "lucro_acumulado": -12540,
             "roi_pct": -36.72
-          },
-          {
-            "vehicle_id": 27,
-            "vehicle_name": "FIAT CRONOS DRIVE",
-            "plate": "SIT7E16",
-            "valor_compra": 49177.5,
-            "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 30454,
-            "investimento_total": 49177.5,
-            "lucro_acumulado": -18723.5,
-            "roi_pct": -38.07
           },
           {
             "vehicle_id": 24,
@@ -266,10 +280,10 @@
             "plate": "QOA5G39",
             "valor_compra": 31020,
             "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 12360,
+            "total_receita_acumulada": 14660,
             "investimento_total": 31020,
-            "lucro_acumulado": -18660,
-            "roi_pct": -60.15
+            "lucro_acumulado": -16360,
+            "roi_pct": -52.74
           },
           {
             "vehicle_id": 26,
@@ -305,6 +319,17 @@
             "roi_pct": -74.97
           },
           {
+            "vehicle_id": 33,
+            "vehicle_name": "HYUNDAI HB20S - VISION",
+            "plate": "RUA9I75",
+            "valor_compra": 55000,
+            "total_despesas_acumuladas": 0,
+            "total_receita_acumulada": 8661,
+            "investimento_total": 55000,
+            "lucro_acumulado": -46339,
+            "roi_pct": -84.25
+          },
+          {
             "vehicle_id": 35,
             "vehicle_name": "FIAT MOBI LIKE",
             "plate": "SHI8A47",
@@ -314,17 +339,6 @@
             "investimento_total": 27000,
             "lucro_acumulado": -22850,
             "roi_pct": -84.63
-          },
-          {
-            "vehicle_id": 33,
-            "vehicle_name": "HYUNDAI HB20S - VISION",
-            "plate": "RUA9I75",
-            "valor_compra": 55000,
-            "total_despesas_acumuladas": 0,
-            "total_receita_acumulada": 7840,
-            "investimento_total": 55000,
-            "lucro_acumulado": -47160,
-            "roi_pct": -85.75
           },
           {
             "vehicle_id": 36,
@@ -386,6 +400,17 @@
       "fase2": {
         "utilizacao_por_veiculo": [
           {
+            "vehicle_id": 31,
+            "vehicle_name": "FORD KA SEDAN1.5",
+            "plate": "QOA5G39",
+            "dias_alugados": 32,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 103.2,
+            "daily_rate": 100,
+            "receita_realizada": 3200,
+            "receita_perdida_ociosidade": -100
+          },
+          {
             "vehicle_id": 35,
             "vehicle_name": "FIAT MOBI LIKE",
             "plate": "SHI8A47",
@@ -408,15 +433,48 @@
             "receita_perdida_ociosidade": 1142.8
           },
           {
-            "vehicle_id": 30,
-            "vehicle_name": "VW POLO TRACK - PRATA 23",
-            "plate": "AXG5F56",
+            "vehicle_id": 37,
+            "vehicle_name": "BYD DOLPHIN GS",
+            "plate": "UQZ0H38",
+            "dias_alugados": 23,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 74.2,
+            "daily_rate": 171.42,
+            "receita_realizada": 3942.66,
+            "receita_perdida_ociosidade": 1371.36
+          },
+          {
+            "vehicle_id": 32,
+            "vehicle_name": "VW POLO TRACK - BRANCO 24",
+            "plate": "SIJ8I28",
             "dias_alugados": 23,
             "dias_no_mes": 31,
             "taxa_utilizacao_pct": 74.2,
             "daily_rate": 100,
             "receita_realizada": 2300,
             "receita_perdida_ociosidade": 800
+          },
+          {
+            "vehicle_id": 33,
+            "vehicle_name": "HYUNDAI HB20S - VISION",
+            "plate": "RUA9I75",
+            "dias_alugados": 23,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 74.2,
+            "daily_rate": 114.28,
+            "receita_realizada": 2628.44,
+            "receita_perdida_ociosidade": 914.24
+          },
+          {
+            "vehicle_id": 34,
+            "vehicle_name": "HYUNDAI HB20S - VISION",
+            "plate": "RUA9I69",
+            "dias_alugados": 23,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 74.2,
+            "daily_rate": 114.28,
+            "receita_realizada": 2628.44,
+            "receita_perdida_ociosidade": 914.24
           },
           {
             "vehicle_id": 10,
@@ -485,37 +543,15 @@
             "receita_perdida_ociosidade": 800
           },
           {
-            "vehicle_id": 32,
-            "vehicle_name": "VW POLO TRACK - BRANCO 24",
-            "plate": "SIJ8I28",
+            "vehicle_id": 30,
+            "vehicle_name": "VW POLO TRACK - PRATA 23",
+            "plate": "AXG5F56",
             "dias_alugados": 23,
             "dias_no_mes": 31,
             "taxa_utilizacao_pct": 74.2,
             "daily_rate": 100,
             "receita_realizada": 2300,
             "receita_perdida_ociosidade": 800
-          },
-          {
-            "vehicle_id": 34,
-            "vehicle_name": "HYUNDAI HB20S - VISION",
-            "plate": "RUA9I69",
-            "dias_alugados": 23,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 74.2,
-            "daily_rate": 114.28,
-            "receita_realizada": 2628.44,
-            "receita_perdida_ociosidade": 914.24
-          },
-          {
-            "vehicle_id": 31,
-            "vehicle_name": "FORD KA SEDAN1.5",
-            "plate": "QOA5G39",
-            "dias_alugados": 21,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 67.7,
-            "daily_rate": 100,
-            "receita_realizada": 2100,
-            "receita_perdida_ociosidade": 1000
           },
           {
             "vehicle_id": 28,
@@ -527,28 +563,6 @@
             "daily_rate": 100,
             "receita_realizada": 1600,
             "receita_perdida_ociosidade": 1500
-          },
-          {
-            "vehicle_id": 37,
-            "vehicle_name": "BYD DOLPHIN GS",
-            "plate": "UQZ0H38",
-            "dias_alugados": 15,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 48.4,
-            "daily_rate": 171.42,
-            "receita_realizada": 2571.3,
-            "receita_perdida_ociosidade": 2742.72
-          },
-          {
-            "vehicle_id": 33,
-            "vehicle_name": "HYUNDAI HB20S - VISION",
-            "plate": "RUA9I75",
-            "dias_alugados": 15,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 48.4,
-            "daily_rate": 114.28,
-            "receita_realizada": 1714.2,
-            "receita_perdida_ociosidade": 1828.48
           },
           {
             "vehicle_id": 6,
@@ -573,17 +587,6 @@
             "receita_perdida_ociosidade": 3542.68
           },
           {
-            "vehicle_id": 38,
-            "vehicle_name": "NISSAN KICKS",
-            "plate": "SDF7F28",
-            "dias_alugados": 0,
-            "dias_no_mes": 31,
-            "taxa_utilizacao_pct": 0,
-            "daily_rate": 142.85,
-            "receita_realizada": 0,
-            "receita_perdida_ociosidade": 4428.35
-          },
-          {
             "vehicle_id": 29,
             "vehicle_name": "HYUNDAI HB20 LIMITED",
             "plate": "RUS8I59",
@@ -593,6 +596,17 @@
             "daily_rate": 100,
             "receita_realizada": 0,
             "receita_perdida_ociosidade": 3100
+          },
+          {
+            "vehicle_id": 38,
+            "vehicle_name": "NISSAN KICKS",
+            "plate": "SDF7F28",
+            "dias_alugados": 0,
+            "dias_no_mes": 31,
+            "taxa_utilizacao_pct": 0,
+            "daily_rate": 142.85,
+            "receita_realizada": 0,
+            "receita_perdida_ociosidade": 4428.35
           }
         ],
         "manutencao_por_veiculo": [
@@ -711,7 +725,7 @@
           {
             "vehicle_id": 36,
             "vehicle_name": "TOYOTA COROLLA XEI",
-            "num_manutencoes": 2,
+            "num_manutencoes": 3,
             "media_dias_manutencao": 0,
             "total_dias_parado": 0,
             "receita_perdida_manutencao": 0
@@ -775,11 +789,18 @@
               "receita_total_veiculo": 2600
             },
             {
+              "vehicle_id": 31,
+              "vehicle_name": "FORD KA SEDAN1.5",
+              "num_locacoes": 1,
+              "ticket_medio_veiculo": 2300,
+              "receita_total_veiculo": 2300
+            },
+            {
               "vehicle_id": 37,
               "vehicle_name": "BYD DOLPHIN GS",
-              "num_locacoes": 1,
+              "num_locacoes": 2,
               "ticket_medio_veiculo": 1200,
-              "receita_total_veiculo": 1200
+              "receita_total_veiculo": 2400
             },
             {
               "vehicle_id": 36,
@@ -798,9 +819,16 @@
             {
               "vehicle_id": 33,
               "vehicle_name": "HYUNDAI HB20S - VISION",
-              "num_locacoes": 1,
+              "num_locacoes": 2,
               "ticket_medio_veiculo": 750,
-              "receita_total_veiculo": 750
+              "receita_total_veiculo": 1500
+            },
+            {
+              "vehicle_id": 30,
+              "vehicle_name": "VW POLO TRACK - PRATA 23",
+              "num_locacoes": 2,
+              "ticket_medio_veiculo": 700,
+              "receita_total_veiculo": 1400
             },
             {
               "vehicle_id": 32,
@@ -815,13 +843,6 @@
               "num_locacoes": 1,
               "ticket_medio_veiculo": 700,
               "receita_total_veiculo": 700
-            },
-            {
-              "vehicle_id": 30,
-              "vehicle_name": "VW POLO TRACK - PRATA 23",
-              "num_locacoes": 2,
-              "ticket_medio_veiculo": 700,
-              "receita_total_veiculo": 1400
             },
             {
               "vehicle_id": 10,
@@ -880,13 +901,6 @@
               "receita_total_veiculo": 0
             },
             {
-              "vehicle_id": 31,
-              "vehicle_name": "FORD KA SEDAN1.5",
-              "num_locacoes": 0,
-              "ticket_medio_veiculo": 0,
-              "receita_total_veiculo": 0
-            },
-            {
               "vehicle_id": 8,
               "vehicle_name": "PULSE 2024",
               "num_locacoes": 0,
@@ -901,7 +915,7 @@
               "receita_total_veiculo": 0
             }
           ],
-          "geral": 893.3333333333334
+          "geral": 981.25
         },
         "ltv_clientes": [
           {
@@ -916,11 +930,11 @@
           {
             "customer_id": 8,
             "customer_name": "BRUNO OLIVEIRA ROCHA",
-            "num_locacoes": 62,
-            "ltv": 44950,
-            "ticket_medio": 725,
+            "num_locacoes": 63,
+            "ltv": 45700,
+            "ticket_medio": 725.396825,
             "primeira_locacao": "2025-09-22T00:00:00.000Z",
-            "ultima_locacao": "2026-12-07T00:00:00.000Z"
+            "ultima_locacao": "2026-12-14T00:00:00.000Z"
           },
           {
             "customer_id": 20,
@@ -959,6 +973,24 @@
             "ultima_locacao": "2026-12-14T00:00:00.000Z"
           },
           {
+            "customer_id": 25,
+            "customer_name": "ALEXANDRE NAVARRO FEITOSA",
+            "num_locacoes": 11,
+            "ltv": 17730,
+            "ticket_medio": 1611.818181,
+            "primeira_locacao": "2026-05-11T00:00:00.000Z",
+            "ultima_locacao": "2026-12-21T00:00:00.000Z"
+          },
+          {
+            "customer_id": 28,
+            "customer_name": "RENATO SILVA RAFAEL",
+            "num_locacoes": 23,
+            "ltv": 17571,
+            "ticket_medio": 763.956521,
+            "primeira_locacao": "2026-07-09T00:00:00.000Z",
+            "ultima_locacao": "2026-12-14T00:00:00.000Z"
+          },
+          {
             "customer_id": 15,
             "customer_name": "MARCELO DE MORAIS OLIVEIRA",
             "num_locacoes": 8,
@@ -966,24 +998,6 @@
             "ticket_medio": 2138.25,
             "primeira_locacao": "2025-11-26T00:00:00.000Z",
             "ultima_locacao": "2026-07-25T00:00:00.000Z"
-          },
-          {
-            "customer_id": 28,
-            "customer_name": "RENATO SILVA RAFAEL",
-            "num_locacoes": 22,
-            "ltv": 16371,
-            "ticket_medio": 744.136363,
-            "primeira_locacao": "2026-07-09T00:00:00.000Z",
-            "ultima_locacao": "2026-12-07T00:00:00.000Z"
-          },
-          {
-            "customer_id": 25,
-            "customer_name": "ALEXANDRE NAVARRO FEITOSA",
-            "num_locacoes": 10,
-            "ltv": 15430,
-            "ticket_medio": 1543,
-            "primeira_locacao": "2026-05-11T00:00:00.000Z",
-            "ultima_locacao": "2026-11-20T00:00:00.000Z"
           },
           {
             "customer_id": 1030,
@@ -1279,15 +1293,15 @@
             }
           ],
           "valor_frota_atual": 833089.83,
-          "equity_estimado": 835449.6799999999,
-          "saldo_caixa": 2359.85
+          "equity_estimado": 838879.6799999999,
+          "saldo_caixa": 5789.85
         },
-        "crescimento_mom": -58.67,
-        "crescimento_anual": 1273.59,
+        "crescimento_mom": -50.25,
+        "crescimento_anual": 1292.32,
         "depreciacao_mensal": 16237.86,
-        "receita_total": 20850,
+        "receita_total": 25100,
         "receita_anterior_mes": 50450,
-        "receita_ano_atual": 311806,
+        "receita_ano_atual": 316056,
         "receita_ano_anterior": 22700
       }
     },
